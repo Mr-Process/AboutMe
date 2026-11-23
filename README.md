@@ -27,13 +27,13 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
+*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
+    *A work in progress or experimental project without a description yet.*
+    *Built with **JavaScript** • Last active: Nov 22, 2026*
+
 *   **[Aethergram](https://github.com/Mr-Process/Aethergram)**
     *Aethergram — Liquid Glass & Material 3 Telegram client for macOS powered by TDLib 1.8.70*
     *Built with **Swift** • Last active: Nov 21, 2026*
-
-*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Nov 21, 2026*
 
 *   **[telegram-clone-worker](https://github.com/Mr-Process/telegram-clone-worker)**
     *A work in progress or experimental project without a description yet.*
