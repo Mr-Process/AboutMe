@@ -29,7 +29,7 @@ Here is a living overview of my current projects, experiments, and tools, automa
 
 *   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
     *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Nov 30, 2026*
+    *Built with **JavaScript** • Last active: Dec 1, 2026*
 
 *   **[Aethergram](https://github.com/Mr-Process/Aethergram)**
     *Aethergram — Liquid Glass & Material 3 Telegram client for macOS powered by TDLib 1.8.70*
