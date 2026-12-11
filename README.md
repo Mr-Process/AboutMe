@@ -27,13 +27,13 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
+*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
+    *A work in progress or experimental project without a description yet.*
+    *Built with **JavaScript** • Last active: Dec 10, 2026*
+
 *   **[lra-hermes-plugin](https://github.com/Mr-Process/lra-hermes-plugin)**
     *Hermes Agent plugin: run durable, verification-gated Long-Running Agents (LRA) missions from a chat*
     *Built with **Python** • Last active: Dec 10, 2026*
-
-*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Dec 9, 2026*
 
 *   **[Aethergram](https://github.com/Mr-Process/Aethergram)**
     *Aethergram — Liquid Glass & Material 3 Telegram client for macOS powered by TDLib 1.8.70*
