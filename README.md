@@ -27,6 +27,10 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
+*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
+    *A work in progress or experimental project without a description yet.*
+    *Built with **JavaScript** • Last active: Dec 25, 2026*
+
 *   **[agent-decision-log](https://github.com/Mr-Process/agent-decision-log)**
     *A work in progress or experimental project without a description yet.*
     *Built with **TypeScript** • Last active: Dec 24, 2026*
@@ -34,10 +38,6 @@ Here is a living overview of my current projects, experiments, and tools, automa
 *   **[secp-ai](https://github.com/Mr-Process/secp-ai)**
     *Pure-Python secp256k1 precomputation helpers for AI agents — zero native dependencies*
     *Built with **Python** • Last active: Dec 24, 2026*
-
-*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Dec 24, 2026*
 
 *   **[lra-hermes-plugin](https://github.com/Mr-Process/lra-hermes-plugin)**
     *Hermes Agent plugin: run durable, verification-gated Long-Running Agents (LRA) missions from a chat*
