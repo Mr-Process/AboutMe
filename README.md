@@ -27,9 +27,13 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
+*   **[cf-agents-playground](https://github.com/Mr-Process/cf-agents-playground)**
+    *A work in progress or experimental project without a description yet.*
+    *Built with **TypeScript** • Last active: Dec 29, 2026*
+
 *   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
     *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Dec 27, 2026*
+    *Built with **JavaScript** • Last active: Dec 28, 2026*
 
 *   **[agent-decision-log](https://github.com/Mr-Process/agent-decision-log)**
     *A work in progress or experimental project without a description yet.*
@@ -63,12 +67,8 @@ Here is a living overview of my current projects, experiments, and tools, automa
     *MCP ↔ ACP bridge: Cloudflare Worker bridging Model Context Protocol to Agent Commerce Protocol (ERC-8183)*
     *Built with **TypeScript** • Last active: Aug 30, 2026*
 
-*   **[fhe-saas-analytics](https://github.com/Mr-Process/fhe-saas-analytics)**
-    *Privacy-preserving SaaS analytics service using Fully Homomorphic Encryption (FHE)*
-    *Built with **Python** • Last active: Aug 29, 2026*
 
-
-*...and 4 more projects that I'm building! Check out my [repositories page](https://github.com/Mr-Process?tab=repositories) for the full list.*
+*...and 5 more projects that I'm building! Check out my [repositories page](https://github.com/Mr-Process?tab=repositories) for the full list.*
 
 <!-- PROJECTS_END -->
 
