@@ -27,48 +27,48 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
-*   **[cf-agents-playground](https://github.com/Mr-Process/cf-agents-playground)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **TypeScript** • Last active: Dec 29, 2026*
+*   **[marrow](https://github.com/Mr-Process/marrow)**
+    *Small Blood standard-library helpers: iterator folds and a byte-builder CSV printer.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Dec 28, 2026*
+*   **[corpuscle](https://github.com/Mr-Process/corpuscle)**
+    *A minimal Blood TUI counter with keyboard handling and a headless test.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[agent-decision-log](https://github.com/Mr-Process/agent-decision-log)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **TypeScript** • Last active: Dec 24, 2026*
+*   **[transfuse](https://github.com/Mr-Process/transfuse)**
+    *Blood language editor snippets and a one-screen quick card for editors and coding agents.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[secp-ai](https://github.com/Mr-Process/secp-ai)**
-    *Pure-Python secp256k1 precomputation helpers for AI agents — zero native dependencies*
-    *Built with **Python** • Last active: Dec 24, 2026*
+*   **[pulse](https://github.com/Mr-Process/pulse)**
+    *A minimal HTTP JSON agent tool-call loop skeleton written in Blood.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[lra-hermes-plugin](https://github.com/Mr-Process/lra-hermes-plugin)**
-    *Hermes Agent plugin: run durable, verification-gated Long-Running Agents (LRA) missions from a chat*
-    *Built with **Python** • Last active: Dec 10, 2026*
+*   **[vein](https://github.com/Mr-Process/vein)**
+    *Line counter and JSON pretty-printer CLI written in Blood.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[Aethergram](https://github.com/Mr-Process/Aethergram)**
-    *Aethergram — Liquid Glass & Material 3 Telegram client for macOS powered by TDLib 1.8.70*
-    *Built with **Swift** • Last active: Nov 21, 2026*
+*   **[antibody](https://github.com/Mr-Process/antibody)**
+    *A property-based test of std.sort.sort_by_key written in Blood.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[telegram-clone-worker](https://github.com/Mr-Process/telegram-clone-worker)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **TypeScript** • Last active: Oct 28, 2026*
+*   **[fibrin](https://github.com/Mr-Process/fibrin)**
+    *BLAKE3 hash test vectors in Blood.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[mcp-validator](https://github.com/Mr-Process/mcp-validator)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **TypeScript** • Last active: Sep 11, 2026*
+*   **[plasma](https://github.com/Mr-Process/plasma)**
+    *CBOR and MessagePack round-trip checks written in Blood.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[t-rex-claw](https://github.com/Mr-Process/t-rex-claw)**
-    *T-Rex Claw OS - Cyberpunk Production Deployment System. Self-healing Docker orchestration with 7 containers, AI-powered multi-agent routing, vector memory, and neon-green glassmorphism UI.*
-    *Built with **Python** • Last active: Aug 30, 2026*
+*   **[artery](https://github.com/Mr-Process/artery)**
+    *A tiny HTTP server in Blood with two routes and a loopback test.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[acp-bridge-mcp](https://github.com/Mr-Process/acp-bridge-mcp)**
-    *MCP ↔ ACP bridge: Cloudflare Worker bridging Model Context Protocol to Agent Commerce Protocol (ERC-8183)*
-    *Built with **TypeScript** • Last active: Aug 30, 2026*
+*   **[sanguine](https://github.com/Mr-Process/sanguine)**
+    *pass@k estimates and usage-total aggregation for LLM evaluation runs, in Blood.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
 
-*...and 5 more projects that I'm building! Check out my [repositories page](https://github.com/Mr-Process?tab=repositories) for the full list.*
+*...and 15 more projects that I'm building! Check out my [repositories page](https://github.com/Mr-Process?tab=repositories) for the full list.*
 
 <!-- PROJECTS_END -->
 
