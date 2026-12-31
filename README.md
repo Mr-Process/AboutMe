@@ -27,48 +27,48 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
-*   **[marrow](https://github.com/Mr-Process/marrow)**
-    *Small Blood standard-library helpers: iterator folds and a byte-builder CSV printer.*
+*   **[artery-console](https://github.com/Mr-Process/artery-console)**
+    *Artery — native macOS console for the Blood agent stack (trail, cascade, assay, ligand, blast)*
+    *Built with **Swift** • Last active: Dec 31, 2026*
+
+*   **[cascade](https://github.com/Mr-Process/cascade)**
+    *A multi-step task runner with retries and a step log in Blood*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[corpuscle](https://github.com/Mr-Process/corpuscle)**
-    *A minimal Blood TUI counter with keyboard handling and a headless test.*
+*   **[trail](https://github.com/Mr-Process/trail)**
+    *A hash-chained agent loop journal in Blood.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[transfuse](https://github.com/Mr-Process/transfuse)**
-    *Blood language editor snippets and a one-screen quick card for editors and coding agents.*
+*   **[assay](https://github.com/Mr-Process/assay)**
+    *Score agent outputs against expected values, in Blood.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[pulse](https://github.com/Mr-Process/pulse)**
-    *A minimal HTTP JSON agent tool-call loop skeleton written in Blood.*
+*   **[blast](https://github.com/Mr-Process/blast)**
+    *Train and use small local models, in Blood: BPE tokenizer, dataset tools, local embedding index, eval scorer and numeric kernels.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[vein](https://github.com/Mr-Process/vein)**
-    *Line counter and JSON pretty-printer CLI written in Blood.*
+*   **[ligand](https://github.com/Mr-Process/ligand)**
+    *A cited corpus search agent in Blood — searches a local directory and answers with [path:line] citations*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
+
+*   **[thrombin](https://github.com/Mr-Process/thrombin)**
+    *Reads a wasm module's section table straight from the binary and reports each size against an optional budget.*
+    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
+
+*   **[platelet](https://github.com/Mr-Process/platelet)**
+    *Numbers and labels every non-empty line of a counterexample trace.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
 *   **[antibody](https://github.com/Mr-Process/antibody)**
     *A property-based test of std.sort.sort_by_key written in Blood.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
-*   **[fibrin](https://github.com/Mr-Process/fibrin)**
-    *BLAKE3 hash test vectors in Blood.*
-    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
-
-*   **[plasma](https://github.com/Mr-Process/plasma)**
-    *CBOR and MessagePack round-trip checks written in Blood.*
-    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
-
-*   **[artery](https://github.com/Mr-Process/artery)**
-    *A tiny HTTP server in Blood with two routes and a loopback test.*
-    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
-
-*   **[sanguine](https://github.com/Mr-Process/sanguine)**
-    *pass@k estimates and usage-total aggregation for LLM evaluation runs, in Blood.*
+*   **[lymphoid](https://github.com/Mr-Process/lymphoid)**
+    *Encodes the same two-entry map as JSON, TOML, CBOR and MessagePack and prints each size.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
 
-*...and 15 more projects that I'm building! Check out my [repositories page](https://github.com/Mr-Process?tab=repositories) for the full list.*
+*...and 40 more projects that I'm building! Check out my [repositories page](https://github.com/Mr-Process?tab=repositories) for the full list.*
 
 <!-- PROJECTS_END -->
 
