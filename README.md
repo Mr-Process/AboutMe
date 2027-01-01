@@ -31,6 +31,10 @@ Here is a living overview of my current projects, experiments, and tools, automa
     *Artery — native macOS console for the Blood agent stack (trail, cascade, assay, ligand, blast)*
     *Built with **Swift** • Last active: Dec 31, 2026*
 
+*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
+    *A work in progress or experimental project without a description yet.*
+    *Built with **JavaScript** • Last active: Dec 31, 2026*
+
 *   **[cascade](https://github.com/Mr-Process/cascade)**
     *A multi-step task runner with retries and a step log in Blood*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
@@ -61,10 +65,6 @@ Here is a living overview of my current projects, experiments, and tools, automa
 
 *   **[antibody](https://github.com/Mr-Process/antibody)**
     *A property-based test of std.sort.sort_by_key written in Blood.*
-    *Built with Mixed / Undetected • Last active: Dec 30, 2026*
-
-*   **[lymphoid](https://github.com/Mr-Process/lymphoid)**
-    *Encodes the same two-entry map as JSON, TOML, CBOR and MessagePack and prints each size.*
     *Built with Mixed / Undetected • Last active: Dec 30, 2026*
 
 
