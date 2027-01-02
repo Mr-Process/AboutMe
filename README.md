@@ -27,13 +27,13 @@ We are building an AI Platform designed to evolve alongside the future of artifi
 
 Here is a living overview of my current projects, experiments, and tools, automatically updated to reflect my latest work:
 
+*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
+    *A work in progress or experimental project without a description yet.*
+    *Built with **JavaScript** • Last active: Jan 1, 2027*
+
 *   **[artery-console](https://github.com/Mr-Process/artery-console)**
     *Artery — native macOS console for the Blood agent stack (trail, cascade, assay, ligand, blast)*
     *Built with **Swift** • Last active: Dec 31, 2026*
-
-*   **[AboutMe](https://github.com/Mr-Process/AboutMe)**
-    *A work in progress or experimental project without a description yet.*
-    *Built with **JavaScript** • Last active: Dec 31, 2026*
 
 *   **[cascade](https://github.com/Mr-Process/cascade)**
     *A multi-step task runner with retries and a step log in Blood*
